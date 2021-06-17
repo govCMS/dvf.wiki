@@ -1,3 +1,5 @@
+## About
+
 The govCMS-CKAN module for Drupal 7, built by Doghouse for govCMS, brought a new dimension to dynamic data-driven content for Drupal websites.
 
 This is the Drupal 8 evolution of the govCMS_CKAN module, now called the Data Visualisation Framework. This suite of modules deliver greater customisability and control, increasing the number of the data types consumed by the module, and providing more accessibility for developers.
