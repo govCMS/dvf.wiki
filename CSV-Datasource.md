@@ -42,6 +42,8 @@ In this example, our goal is to do the following:
 * Display the fruit types along the bottom X axis
 * The count of fruits will be the Y axis
 
+![Example chart](images/csv-spline-example.png)
+
 ### Visualisation settings
 
 * Select "Spline chart" under "Visualisation style"
