@@ -12,7 +12,7 @@ Out of the box data sources and visualisations
 
 **Data sources**
 * Uploaded/remote CSV/JSON files
-* CKAN data sources via [CKAN Data Visualisation (dvf_ckan)](https://www.drupal.org/project/dvf_ckan)
+* [CKAN data sources](Ckan-Datasource)
 
 **Visualisation formats**
 * [Data tables](https://datatables.net/)
