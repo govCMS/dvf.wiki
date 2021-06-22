@@ -10,7 +10,7 @@ setup a DVF field as per its instructions, the only difference being, make sure 
 In this example, we will make a view that shows a `Bar Chart` that shows a count of different content types in Drupal.
 The goal is to get views outputting something like below, when you visit the path `/content-types.json`
 
-```
+```json
 [
     {
         "type": "Blog article",

@@ -23,7 +23,7 @@ govCMS.
 
 For this example, the following JSON file will be used `fruit-harvested.json`. 
 
-```
+```json
 [
   {
     "name": "Apple",
