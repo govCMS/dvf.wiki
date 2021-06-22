@@ -1,5 +1,3 @@
-# JSON source visualisation
-
 A JSON source is similar to a CSV but due to the multidimensional nature of JSON structure, some additional 
 considerations are required. This page will cover creating a `Bar chart` visualisation on a `Basic page` using the 
 data from an uploaded `JSON file`.
@@ -80,7 +78,7 @@ It should look like this
 
 Click save and view your data visualised as a graph, it should look like the above screenshot.
 
-### Show years on the bottom axis
+### Show types on the bottom axis
 
 If you wanted to change up how this data is displayed and have a bar for each fruit with "grown" and "harvested" 
 displayed along the X axis, you can easily do this using the `X axis grouping` setting (Settings > Axis settings > 

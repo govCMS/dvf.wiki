@@ -10,12 +10,8 @@ The modular design of the data import and visualisation formats grants better cu
 
 ## Related modules
 
-* [CKAN Data Visualisation (dvf_ckan)](https://www.drupal.org/project/dvf_ckan)
-  The module that provides data from a CKAN instance (e.g. www.data.gov.au)
 * [CKAN Connector (ckan_connect)](https://www.drupal.org/project/ckan_connect)
   Utilised by dvf_ckan to connect to CKAN
-* [CSV Data Visualisation (dvf_csv)](https://www.drupal.org/project/dvf_csv)
-  The module that provides data from a csv file available on the web
 
 ## How it works
 

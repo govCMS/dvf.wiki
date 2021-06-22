@@ -1,5 +1,3 @@
-# CSV Source visualisation
-
 A CSV visualisation is the most basic of visualisations, so if you are new to DVF this is a great place to start.
 This page will cover creating a `Spline chart` visualisation on a `Basic page` using the data from an uploaded 
 `CSV file`.
