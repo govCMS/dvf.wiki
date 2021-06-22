@@ -41,7 +41,7 @@ There a few ways to output JSON in views, most require additional modules, for t
 core `REST` module. Enable the following modules:
 
 * RESTful Web Services
-* REST:UI
+* REST UI
 * Serialization
 
 ### Create your view
@@ -57,7 +57,8 @@ core `REST` module. Enable the following modules:
     * Content type (Aggregation type = Group results together, Uncheck link label to referenced entity)
     * ID (Aggregation type = Count)
   * Format > Show > Field Settings, add an alias for each, eg type = name, nid = count
-  * Save and visit `content-types.json`, you should see your JSON view
+
+Save and visit `content-types.json`, you should see your JSON view
     
 ## Use your view data with DVF
 
