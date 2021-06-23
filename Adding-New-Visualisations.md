@@ -65,8 +65,6 @@ use Drupal\Core\Form\FormStateInterface;
 /**
  * Plugin implementation of the 'dvf_radar_chart' visualisation style.
  *
- * @see https://naver.github.io/billboard.js/release/latest/doc/Options.html#.radar
- *
  * @VisualisationStyle(
  *   id = "dvf_radar_chart",
  *   label = @Translation("Radar chart")
@@ -115,8 +113,12 @@ class RadarChart extends AxisChart {
   public function chartBuildSettings(array $records) {
     $settings = parent::chartBuildSettings($records);
 
+    // The billboard.js chart type.
     $settings['chart']['data']['type'] = 'radar';
-    $settings['radar'] = $this->config('radar');
+
+    // The overrides key gets merged into the billboard.js config object.
+    // @see https://naver.github.io/billboard.js/release/latest/doc/Options.html#.radar
+    $settings['overrides']['radar']['direction']['clockwise'] = (bool) $this->config('radar', 'direction', 'clockwise');
 
     return $settings;
   }
@@ -124,3 +126,6 @@ class RadarChart extends AxisChart {
 }
 ```
 
+### Finished product
+
+[[images/chart-type-radar-example.png | width=300px | alt=Radar Example]]
