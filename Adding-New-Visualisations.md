@@ -128,4 +128,13 @@ class RadarChart extends AxisChart {
 
 ### Finished product
 
-[[images/chart-type-radar-example.png | width=300px | alt=Radar Example]]
+This is using the example from [CSV Datasource](CSV-Datasource.md)
+
+[[images/chart-type-radar-example.png | width=500px | alt=Radar Example]]
+
+## Using another frontend library
+
+If you are using a different frontend library, you will to provide your own builder function, as defined 
+[here](https://github.com/govCMS/dvf/blob/2.x/src/Plugin/VisualisationStyleInterface.php#L35) which would internally return
+[something like this](https://github.com/govCMS/dvf/blob/2.x/src/Plugin/Visualisation/Style/TableVisualisationStyleBase.php#L19). 
+You can the get the settings using [this approach](https://github.com/govCMS/dvf/blob/2.x/js/dvfCharts.js).
