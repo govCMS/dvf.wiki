@@ -46,7 +46,7 @@ on, export it to a PNG or CSV or just download the raw CSV source.
 Check out our guides on using DVF with a [CSV source](CSV-Datasource), [JSON source](JSON-Datasource), 
 [CKAN source](Ckan-Datasource) and even using DVF with [Drupal views data](Views-Datasource).
 
-You can also **[browse a large list of examples here](Examples.md)**
+You can also **[browse a large list of examples here](Examples)**
 
 ## Designed to be extended
 
