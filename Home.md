@@ -55,6 +55,7 @@ current functionality isn't enough for your needs, you can create a module that 
 
 Documentation on extending DVF can be found here
 
+* [Extending DVF overview and hooks](Extending-DVF)
 * [Adding a new source](Adding-New-Source)
 * [Adding a new visualisation](Adding-New-Visualisations)
 
