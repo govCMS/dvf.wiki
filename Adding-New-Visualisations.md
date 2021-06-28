@@ -1,8 +1,3 @@
-DVF is built to be extended, this means developers can easily add new data sources or visualisations using Drupals 
-[Plugin API](https://www.drupal.org/docs/drupal-apis/plugin-api/plugin-api-overview). This approach is used in many
-core aspects of Drupal, eg Adding a block or views plugin. It means you can add functionality in your own modules 
-which add more functionality to DVF.
-
 This page will cover adding a new `Visualisation Style` plugin, to keep things simple we will be adding a new chart
 type using the [Billboard.js](https://naver.github.io/billboard.js/) chart library that comes packaged with DVF. That 
 said, your custom visualisation style can leverage any front end library you like.
