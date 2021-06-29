@@ -98,12 +98,16 @@ the minimum required to expose a dataset so you can use it as a DVF source.
   * View your resource, and copy the resource id from the URL, eg `3220de3f-9f1d-498e-95eb-140544981a42`
   * Visit the api url for datastore for this resource
     `http://YOUR_IP:5000/api/3/action/datastore_search?id=3220de3f-9f1d-498e-95eb-140544981a42`
-  * You should see the data from your CSV.  
-* Add to your DVF field
-  * Copy the resource URL from CKAN eg `http://YOUR_IP:5000/dataset/NAME/resource/RESOURCE_ID`
-  * Back in Drupal, add this url to your DVF field
-  * Select a `Visualisation style` (eg table) and expand the `Data settings` section, you should see the fields from
-    your CSV listed. Select a couple of fields (not `_id`).
-  * Save and view your CKAN dataset on your Drupal node!  
-   
+  * You should see the data from your CSV, this means the API and datapusher are functioning correctly
+  * Copy the resource URL from CKAN eg `http://YOUR_IP:5000/dataset/NAME/resource/RESOURCE_ID` (get this by visiting a
+    resource)
+* Back in Drupal
+  * Ensure your CKAN API base url is added to CKAN Connect settings `/admin/config/services/ckan-connect`
+    (Configuration > Web services > CKAN Connect). Eg `http://YOUR_IP:5000/api/3`
+  * Create / edit content that has a DVF Ckan field
+    * Use the resource URL that you copied above in the `Visualisation Url` field
+    * Select a `Visualisation style` (eg table) and expand the `Data settings` section, you should see the fields from
+      your CSV listed. Select a couple of fields (not `_id`).
+    * Save and view your CKAN dataset on your Drupal node!
   
+Checkout some [examples](Examples) for different ways to display your CKAN data.
