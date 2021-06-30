@@ -12,6 +12,9 @@ and guides are available for each plugin type.
 * [Developing a new visualisation style](Adding-New-Visualisations) - A plugin that displays the data. Eg Bar or line
   chart
   
+[Here is an example](https://github.com/jez500/dvf_geojson) of implementing a new DVF source and style with a frontend
+library that is not included with core DVF.
+  
 ## Hooks
 
 Is the functionality provided by DVF really close, but you just want to make some minor tweaks or overrides? Maybe you
